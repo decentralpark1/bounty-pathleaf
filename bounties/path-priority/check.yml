@@ -1,0 +1,5 @@
+name: Search path priority
+module: src/pathleaf/loaders.py
+base: f1b538c
+steps:
+  - run: python check.py path-priority

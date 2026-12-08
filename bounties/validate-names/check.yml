@@ -1,0 +1,5 @@
+name: Validate template names
+module: src/pathleaf/loaders.py
+base: f1b538c
+steps:
+  - run: python check.py validate-names
